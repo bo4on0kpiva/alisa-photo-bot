@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/bot.js": {
+      "includeFiles": "**/*"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/bot.js"
+    }
+  ]
+}
